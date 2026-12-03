@@ -46,7 +46,6 @@ int main()
     printf("\nAverage Marks = %.2f", average);
     printf("\nHighest Marks = %d", highest);
     printf("\nLowest Marks = %d\n", lowest);
-
     return 0;
 }
 
